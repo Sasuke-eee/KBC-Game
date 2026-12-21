@@ -117,6 +117,7 @@ def start():
             ez_used.add(ez_num)
 
             result= ques_generator(*result,Ez_ques,Easy_opt,Ez_ans,ez_num)
+            count,ques_no,Name= result
             if result[1]==-1:
                 prize_gen(*result)
                 break
@@ -130,6 +131,7 @@ def start():
             med_used.add(med_num)
             
             result= ques_generator(*result,Med_ques,Med_opt,Med_ans,med_num)
+            count,ques_no,Name= result
             if result[1]==-1:
                     prize_gen(*result)
                     break
@@ -143,6 +145,7 @@ def start():
             hard_used.add(hard_num)
             
             result= ques_generator(*result,Hard_ques,Hard_opt,Hard_ans,hard_num)
+            count,ques_no,Name= result
             if result[1]==-1:
                 prize_gen(*result)
                 break
@@ -156,12 +159,12 @@ def start():
             Uhard_used.add(Uhard_num)
             
             result= ques_generator(*result,Uhard_ques,Uhard_opt,Uhard_ans,Uhard_num)
+            count,ques_no,Name= result
             if result[1]==-1:
                 prize_gen(*result)
                 break
             else:
                 continue   
-
 
 start()
 
