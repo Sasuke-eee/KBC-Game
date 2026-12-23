@@ -21,7 +21,7 @@ def welcome():
     print("="*40)
 
     name=input("Enter Your name: ")
-    name= name.title()
+    name= name.strip().title()
     print("\n" + "="*40)
     print(f"          Welcome to KBC, {name}     ")
     print("="*40)
@@ -93,7 +93,7 @@ def ques_generator(count,ques_no,name,ques,opt,answ,num):
         print(opt[num])
         answer= input("Enter the Correct Option: ")
     else:
-        if answer.lower()== answ[num][0].lower():
+        if answer.strip().lower()== answ[num][0].lower():
             print("Correct Answer")
             count+=1
             prize_gen(count,ques_no,name)
